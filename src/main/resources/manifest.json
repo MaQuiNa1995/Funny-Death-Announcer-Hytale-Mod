@@ -1,0 +1,20 @@
+{
+  "Group": "maquina1995.github.maqui",
+  "Name": "funny-death-announcer",
+  "Version": "1.0.0",
+  "Description": "A simple mod that adds humorous death messages to the chat",
+  "Authors": [
+    {
+      "Name": "Maquina1995",
+      "Email": "maquina1995@gmail.com",
+      "Url": "https://github.com/MaQuiNa1995"
+    }
+  ],
+  "Website": "https://github.com/MaQuiNa1995",
+  "ServerVersion": "*",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "DisabledByDefault": false,
+  "IncludesAssetPack": false,
+  "Main": "maquina1995.github.maqui.funny.death.announcer.Main"
+}
